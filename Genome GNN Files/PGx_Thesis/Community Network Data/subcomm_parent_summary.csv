@@ -1,0 +1,3 @@
+Method,Parent_Communities,Parents_Subdivided,Total_Sub_Communities,Mean_Subs_per_Parent,Mean_Sub_Modularity,Largest_Parent_Size,Mean_Parent_Size
+Naïve,137,26,261,1.905,0.064498,458,26.32
+Weighted,94,23,191,2.032,0.076782,503,38.36

@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+networkx
+python-igraph
+python-louvain
+torch
+torch-geometric
+transformers
+requests
+tqdm
+openpyxl
+jupyter

@@ -1,0 +1,652 @@
+Drug,Index
+"3,4-methylenedioxymethamphetamine",0
+ABT-751,1
+"Ace Inhibitors, Plain",2
+Alkylating Agents,3
+Analgesics,4
+Angiotensin II Antagonists,5
+Antibiotics,6
+Anticholinergics,7
+Antihypertensives,8
+Antihypertensives And Diuretics In Combination,9
+"Antiinflammatory agents, non-steroids",10
+Antithyroid Preparations,11
+"Antivirals for treatment of HIV infections, combinations",12
+Beta Blocking Agents,13
+"Beta blocking agents, selective",14
+Bisphosphonates,15
+Calcium channel blockers,16
+Dihydropyridine derivatives,17
+Dipeptidyl peptidase 4 (DPP-4) inhibitors,18
+Dopamine agonists,19
+Drugs For Treatment Of Tuberculosis,20
+Drugs Used In Diabetes,21
+Drugs used in alcohol dependence,22
+Drugs used in nicotine dependence,23
+Enzymes,24
+Ergot alkaloids,25
+FEC100,26
+FOLFIRI,27
+FOLFIRINOX,28
+FOLFOX,29
+"HMG CoA reductase inhibitors, other combinations",30
+HMG-CoA reductase inhibitors,31
+Hepatitis vaccines,32
+Influenza vaccines,33
+Measles vaccines,34
+N-desmethyltamoxifen,35
+Opioid anesthetics,36
+Opium alkaloids and derivatives,37
+Other general anesthetics,38
+PD-1/PDL-1 (Programmed cell death protein 1/death ligand 1) inhibitors,39
+Pertussis vaccines,40
+Photodynamic therapy,41
+Platinum compounds,42
+Pyrazolones,43
+S-EDDP,44
+SN-38,45
+Selective serotonin reuptake inhibitors,46
+Sympathomimetics,47
+"Thiazides, plain",48
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,49
+"Vitamin B-complex, Incl. Combinations",50
+Vitamin K and analogues,51
+Vitamin K1,52
+XELOX,53
+XK469,54
+abacavir,55
+abiraterone,56
+acamprosate,57
+acenocoumarol,58
+acetaldehyde,59
+acetaminophen,60
+acetazolamide,61
+acetylcholine,62
+acetylcysteine,63
+adalimumab,64
+adefovir dipivoxil,65
+agomelatine,66
+alemtuzumab,67
+alendronate,68
+alfentanil,69
+allopurinol,70
+alprazolam,71
+amantadine,72
+amikacin,73
+amiloride,74
+aminoglycoside antibacterials,75
+amiodarone,76
+amisulpride,77
+amitriptyline,78
+amlodipine,79
+amodiaquine,80
+amoxicillin,81
+amphetamine,82
+amprenavir,83
+anastrozole,84
+angiotensin II,85
+anthracyclines and related substances,86
+antidepressants,87
+antiepileptics,88
+antineoplastic agents,89
+antipsychotics,90
+antithymocyte globulin,91
+apixaban,92
+aripiprazole,93
+artemether,94
+artesunate,95
+asparaginase,96
+aspirin,97
+ataluren,98
+atazanavir,99
+atazanavir / ritonavir,100
+atenolol,101
+atomoxetine,102
+atorvastatin,103
+atrasentan,104
+axitinib,105
+azathioprine,106
+benazepril,107
+benzodiazepine derivatives,108
+berberine,109
+bevacizumab,110
+bilirubin,111
+bisoprolol,112
+bleomycin,113
+boceprevir,114
+bortezomib,115
+botulinum toxin type a,116
+brexpiprazole,117
+brivaracetam,118
+bromperidol,119
+bucindolol,120
+budesonide,121
+bufuralol,122
+bumetanide,123
+buprenorphine,124
+buprenorphine / naloxone,125
+bupropion,126
+busulfan,127
+butorphanol,128
+caffeine,129
+calcein,130
+calcium,131
+candesartan,132
+cangrelor,133
+cannabinoids,134
+capecitabine,135
+captopril,136
+carbamazepine,137
+carbimazole,138
+carbocisteine,139
+carboplatin,140
+carisoprodol,141
+carvedilol,142
+catecholamines,143
+cavosonstat,144
+cefotaxime,145
+ceftriaxone,146
+celecoxib,147
+cerivastatin,148
+certolizumab pegol,149
+cetuximab,150
+chlorambucil,151
+chloramphenicol,152
+chlorocresol,153
+chloroquine,154
+chlorothiazide,155
+chlorproguanil,156
+chlorpromazine,157
+chlorthalidone,158
+chorionic gonadotropin,159
+cidofovir,160
+cilostazol,161
+ciprofloxacin,162
+cisplatin,163
+citalopram,164
+cladribine,165
+clavulanate,166
+clindamycin,167
+clobazam,168
+clodronate,169
+clomipramine,170
+clonidine,171
+clopidogrel,172
+clozapine,173
+cocaine,174
+codeine,175
+conjugated estrogens,176
+coptisine,177
+corticosteroids,178
+cotinine,179
+cotinine glucuronide,180
+coumarin,181
+creatine,182
+curcumin,183
+cyanocobalamin,184
+cyclophosphamide,185
+cyclosporine,186
+cysteamine,187
+cytarabine,188
+dabigatran,189
+dacarbazine,190
+daclatasvir,191
+dalcetrapib,192
+dapoxetine,193
+dapsone,194
+daptomycin,195
+dasatinib,196
+daunorubicin,197
+debrisoquine,198
+deferasirox,199
+deferiprone,200
+deleobuvir,201
+desflurane,202
+desipramine,203
+desloratadine,204
+desmethylnaproxen,205
+dexamethasone,206
+dexlansoprazole,207
+dexmedetomidine,208
+dexrazoxane,209
+dextroamphetamine,210
+dextromethorphan,211
+dextropropoxyphene,212
+diazepam,213
+diclofenac,214
+dicloxacillin,215
+didanosine,216
+difluorodeoxyuridine,217
+digoxin,218
+dihydrocodeine,219
+dihydroergotamine,220
+dihydrostreptomycin,221
+diltiazem,222
+dimercaprol,223
+dimethyl fumarate,224
+dipyrone,225
+direct acting antivirals,226
+disopyramide,227
+disulfiram,228
+diuretics,229
+dobutamine,230
+docetaxel,231
+dolasetron,232
+dolutegravir,233
+donepezil,234
+doxepin,235
+doxorubicin,236
+doxorubicinol,237
+duloxetine,238
+eculizumab,239
+efavirenz,240
+egfr inhibitors,241
+elexacaftor / tezacaftor / ivacaftor,242
+enalapril,243
+enflurane,244
+entacapone,245
+ephedrine,246
+epirubicin,247
+erenumab,248
+erlotinib,249
+erythromycin,250
+escitalopram,251
+esomeprazole,252
+etanercept,253
+ethambutol,254
+ethanol,255
+ethosuximide,256
+ethylmorphine,257
+etidronic acid,258
+etoposide,259
+etravirine,260
+everolimus,261
+exemestane,262
+exenatide,263
+faldaprevir,264
+farglitazar,265
+febuxostat,266
+fenofibrate,267
+fentanyl,268
+fesoterodine,269
+fexofenadine,270
+flecainide,271
+flucloxacillin,272
+fludarabine,273
+fluindione,274
+flunisolide,275
+fluorouracil,276
+fluoxetine,277
+flupirtine,278
+flurbiprofen,279
+fluticasone propionate,280
+fluvastatin,281
+fluvoxamine,282
+folic acid,283
+follitropin beta,284
+fremanezumab,285
+furosemide,286
+gabapentin,287
+galantamine,288
+galcanezumab,289
+gefitinib,290
+geldanamycin,291
+gemcitabine,292
+gemtuzumab ozogamicin,293
+gentamicin,294
+gliclazide,295
+glimepiride,296
+glipizide,297
+glucarpidase,298
+glucocorticoids,299
+glyburide,300
+granisetron,301
+haloperidol,302
+halothane,303
+hdl cholesterol,304
+heparin,305
+heroin,306
+highly active antiretroviral therapy (haart),307
+hormonal contraceptives for systemic use,308
+hydralazine,309
+hydralazine / isosorbide dinitrate,310
+hydrochlorothiazide,311
+hydrocodone,312
+hydroxychloroquine,313
+hydroxyurea,314
+ibuprofen,315
+icotinib,316
+idarubicin,317
+iloperidone,318
+imatinib,319
+imidapril,320
+imipramine,321
+imiquimod,322
+indinavir,323
+indomethacin,324
+infliximab,325
+insulin recombinant,326
+"interferon alfa-2a, recombinant",327
+"interferon alfa-2b, recombinant",328
+interferon beta-1a,329
+interferon beta-1b,330
+interferons,331
+irbesartan,332
+irinotecan,333
+isepamicin,334
+isoflurane,335
+isoniazid,336
+isoproterenol,337
+itopride,338
+ivacaftor,339
+ivacaftor / lumacaftor,340
+ivacaftor / tezacaftor,341
+kanamycin,342
+ketamine,343
+ketanserin,344
+ketoprofen,345
+ketorolac,346
+l-methylfolate,347
+l-phenylalanine,348
+l-tryptophan,349
+lamivudine,350
+lamotrigine,351
+lansoprazole,352
+lapatinib,353
+latanoprost,354
+ledipasvir,355
+leflunomide,356
+lenalidomide,357
+letermovir,358
+letrozole,359
+leucovorin,360
+levetiracetam,361
+levodopa,362
+levomethadone,363
+liothyronine,364
+liraglutide,365
+lisinopril,366
+lithium,367
+lonafarnib,368
+lopinavir,369
+lorazepam,370
+lornoxicam,371
+losartan,372
+lovastatin,373
+lovastatin acid,374
+lumacaftor,375
+lumefantrine,376
+lurasidone,377
+maprotiline,378
+maraviroc,379
+medroxyprogesterone,380
+mefloquine,381
+meloxicam,382
+melphalan,383
+memantine,384
+menotropins,385
+meperidine,386
+mephenytoin,387
+mercaptopurine,388
+metformin,389
+methacholine,390
+methadone,391
+methamphetamine,392
+methazolamide,393
+methimazole,394
+methotrexate,395
+methoxsalen,396
+methoxyflurane,397
+methylene blue,398
+methylphenidate,399
+methylphenobarbital,400
+methylprednisolone,401
+methysergide,402
+metoprolol,403
+metronidazole,404
+mexiletine,405
+mianserin,406
+micronomicin,407
+midazolam,408
+migalastat,409
+milnacipran,410
+minocycline,411
+mirtazapine,412
+mitotane,413
+mitoxantrone,414
+mizolastine,415
+modafinil,416
+montelukast,417
+morphine,418
+muraglitazar,419
+mycophenolate mofetil,420
+mycophenolic acid,421
+naloxone,422
+naltrexone,423
+naproxen,424
+nedocromil,425
+nefazodone,426
+nelfinavir,427
+nemonapride,428
+neomycin,429
+nevirapine,430
+nicotine,431
+nifedipine,432
+nilotinib,433
+nimodipine,434
+nitrendipine,435
+nitrofurantoin,436
+nitroprusside,437
+nitrous oxide,438
+norclobazam,439
+nortriptyline,440
+o-desmethyltramadol,441
+olanzapine,442
+olmesartan,443
+omeprazole,444
+ondansetron,445
+opioids,446
+opipramol,447
+oseltamivir,448
+oxaliplatin,449
+oxazepam,450
+oxcarbazepine,451
+oxycodone,452
+paclitaxel,453
+paliperidone,454
+palonosetron,455
+pamidronate,456
+panitumumab,457
+pantoprazole,458
+paroxetine,459
+pazopanib,460
+pegaptanib,461
+pegaspargase,462
+peginterferon alfa-2a,463
+peginterferon alfa-2b,464
+pegloticase,465
+pemetrexed,466
+penicillin g,467
+penicillin v,468
+perindopril,469
+perphenazine,470
+phenazepam,471
+phenazopyridine,472
+phenobarbital,473
+phenprocoumon,474
+phenylephrine,475
+phenytoin,476
+pioglitazone,477
+piroxicam,478
+pitavastatin,479
+pitrakinra,480
+platinum,481
+pramipexole,482
+prasugrel,483
+pravastatin,484
+prednisolone,485
+prednisone,486
+pregabalin,487
+primaquine,488
+prochlorperazine,489
+progesterone,490
+propafenone,491
+propionic acid derivatives,492
+propofol,493
+propranolol,494
+propylthiouracil,495
+protease inhibitors,496
+purine analogues,497
+pyrazinamide,498
+pyrimethamine,499
+qt-prolonging drugs,500
+quetiapine,501
+quinapril,502
+quinidine,503
+rabeprazole,504
+radiotherapy,505
+raloxifene,506
+raltitrexed,507
+ramipril,508
+ranibizumab,509
+rasagiline,510
+rasburicase,511
+regadenoson,512
+regorafenib,513
+remifentanil,514
+repaglinide,515
+rhodamine 123,516
+ribavirin,517
+rifampin,518
+risedronate,519
+risperidone,520
+ritodrine,521
+ritonavir,522
+rituximab,523
+rivaroxaban,524
+rivastigmine,525
+rizatriptan,526
+rocuronium,527
+rofecoxib,528
+rosiglitazone,529
+rosuvastatin,530
+sacituzumab govitecan,531
+sacubitril,532
+salbutamol,533
+salmeterol,534
+salvianolic acid b,535
+selective beta-2-adrenoreceptor agonists,536
+selegiline,537
+sertraline,538
+sevoflurane,539
+sibutramine,540
+sildenafil,541
+silibinin,542
+simeprevir,543
+simvastatin,544
+simvastatin acid,545
+sipoglitazar,546
+siponimod,547
+sirolimus,548
+sitagliptin,549
+sofosbuvir,550
+somatropin recombinant,551
+sorafenib,552
+sotalol,553
+sparteine,554
+spironolactone,555
+stavudine,556
+streptomycin,557
+succinylcholine,558
+sufentanil,559
+sulfadoxine,560
+sulfamethoxazole,561
+sulfamethoxazole / trimethoprim,562
+sulfametopyrazine,563
+sulfasalazine,564
+sulfinpyrazone,565
+"sulfonamides, urea derivatives",566
+sulindac,567
+sumatriptan,568
+sunitinib,569
+tacrolimus,570
+talinolol,571
+tamoxifen,572
+tapentadol,573
+taxanes,574
+tegafur,575
+tegafur / gimeracil / oteracil,576
+telaprevir,577
+telmisartan,578
+temozolomide,579
+temsirolimus,580
+tenofovir,581
+tenofovir disoproxil fumarate,582
+tenoxicam,583
+terbutaline,584
+testosterone,585
+tezacaftor,586
+thalidomide,587
+thiazolidinediones,588
+thioguanine,589
+thioridazine,590
+thiotepa,591
+thyrotropin alfa,592
+tianeptine,593
+ticagrelor,594
+ticlopidine,595
+tiludronate,596
+timolol,597
+tiotropium,598
+tipifarnib,599
+tipiracil hydrochloride,600
+tobramycin,601
+tocilizumab,602
+tolbutamide,603
+tolperisone,604
+tolterodine,605
+topiramate,606
+topoisomerase I inhibitors,607
+topotecan,608
+torasemide,609
+tramadol,610
+trandolapril,611
+tranilast,612
+trastuzumab,613
+triamcinolone,614
+trichloroethylene,615
+trifluoperazine,616
+trifluridine,617
+triglycerides,618
+trimipramine,619
+tropisetron,620
+urofollitropin,621
+ustekinumab,622
+valganciclovir,623
+valproic acid,624
+vancomycin,625
+vardenafil,626
+varenicline,627
+velpatasvir,628
+venlafaxine,629
+verapamil,630
+vildagliptin,631
+vinblastine,632
+vincristine,633
+vindesine,634
+vinorelbine,635
+"vitamin b-complex, plain",636
+vitamin e,637
+volatile anesthetics,638
+voriconazole,639
+vortioxetine,640
+voxilaprevir,641
+warfarin,642
+zafirlukast,643
+zidovudine,644
+zileuton,645
+zinc acetate,646
+ziprasidone,647
+zoledronate,648
+zonisamide,649
+zuclopenthixol,650

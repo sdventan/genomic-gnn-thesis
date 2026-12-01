@@ -1,0 +1,4 @@
+Method,Network,Nodes,Edges,Density,Communities_Detected,Modularity,Largest_Community_Size
+Weighted,Gene-Gene,2955,100338,0.022989,105,0.70185,382
+Weighted,Drug-Drug,594,9767,0.055456,29,0.381072,99
+Weighted,Complete,3606,116140,0.017868,94,0.702406,503
