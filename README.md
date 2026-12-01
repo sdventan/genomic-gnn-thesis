@@ -27,7 +27,7 @@ The work has three parts:
 5. Community detection: Louvain on gene-gene, drug-drug and combined networks, then recursive Louvain to find sub-communities.
 6. Analysis: community structure, phenotype enrichment (such as toxicity, efficacy and metabolism), sentiment profile, and drug and gene composition. Visualizations are in a separate notebook.
 
-## Key results
+## Key Results
 
 Sentiment models against a ground-truth set of 200 annotations:
 
@@ -42,18 +42,18 @@ Sentiment models against a ground-truth set of 200 annotations:
 - Louvain found 137 communities (modularity 0.706) in the naive combined network and 94 communities (modularity 0.702) in the weighted one.
 - Recursive Louvain produced 260 sub-communities for the naive method and 193 for the weighted method.
 
-## My contribution
+## My Contribution
 
 I was a research team member on this project. I preprocessed and integrated the ClinPGx annotation datasets, evaluated the BERT, LLaMA and OpenAI sentiment models against the ground-truth labels, and helped with graph construction, visualization and network metrics across the drug-gene and gene-gene layers.
 
-## Repository layout
+## Repository "ayout
 
 - `Genome GNN Files/Thesis_Notebook_Final.ipynb`: preprocessing, sentiment evaluation, graph construction and community detection.
 - `Genome GNN Files/Visualization_Notebook_Final.ipynb`: exploratory analysis and network visualizations.
 - `Genome GNN Files/PGx_Thesis/`: intermediate and final data, graphs and labels.
 - `Genome GNN Files/Initial Datasets/`: starting annotation tables.
 
-## How to run
+## How to Run
 
 1. Create a Python environment and run `pip install -r requirements.txt`.
 2. Open the notebooks in Jupyter. Run the thesis notebook first, then the visualization notebook.
